@@ -25,3 +25,4 @@ Our product code is private. What you can read today: **[rec-eval-harness](https
 
 - Website: [friday13ailabs.com](https://friday13ailabs.com)
 - Open list: [awesome-post-quantum-migration](https://github.com/friday13ailabs/awesome-post-quantum-migration)
+- Legal notice (Impressum): [friday13ailabs.com/impressum](https://friday13ailabs.com/impressum)
