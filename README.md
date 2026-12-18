@@ -10,7 +10,7 @@ Our product code is private. What you can read today: **[rec-eval-harness](https
 |---|---|---|
 | **MovieRadar** | Movie and TV tracking with recommendations from watch history. Next.js serves the web UI and a shared REST/SSE API; an Expo mobile client uses the same backend. Hidden-gem discovery, mood-based picks, streaming chat. | iOS in review |
 | **Perfecting** | Flutter cooking iteration journal with an offline core. Optional AI features sit behind versioned consent and the user's own provider key, kept in OS secure storage. | iOS in preparation |
-| **BookHaltung** | Local-first Flutter app for landlords: meter readings, running costs, utility-cost statements. Stored statement snapshots and exact-cent regression tests keep issued calculations reproducible. | [Live on the App Store (DE)](https://apps.apple.com/in/app/bookhaltung/id6821412902) |
+| **BookHaltung** | Local-first Flutter app for landlords: meter readings, running costs, utility-cost statements. Stored statement snapshots and exact-cent regression tests keep issued calculations reproducible. | [Live on the App Store (DE)](https://apps.apple.com/de/app/bookhaltung/id6821412902) |
 
 ## Engineering decisions
 
@@ -20,6 +20,11 @@ Our product code is private. What you can read today: **[rec-eval-harness](https
 - **Protect existing records.** BookHaltung checks that code changes never alter previously issued calculations.
 
 **Stack:** TypeScript, Next.js, Expo/React Native, Prisma/PostgreSQL, REST/SSE, Flutter/Dart, SQLite.
+
+## Open source
+
+- **[rec-eval-harness](https://github.com/friday13ailabs/rec-eval-harness)** — a small, dependency-free TypeScript harness for evaluating taste-based recommenders, with a popularity control, a title-verification (anti-hallucination) check and synthetic data. MIT.
+- **[awesome-post-quantum-migration](https://github.com/friday13ailabs/awesome-post-quantum-migration)** — a checked list for moving to post-quantum cryptography: the NSA advisory, NIST standards (ML-KEM, ML-DSA), government migration guides, who already supports PQC, scanners, libraries and books.
 
 ## Find us
 
